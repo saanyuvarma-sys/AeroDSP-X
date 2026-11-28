@@ -74,3 +74,13 @@ This is an educational prototype inspired by aerospace sensor applications. It i
 
 ## Author
 B.Tech Electronics and Communication Engineering Student
+
+---
+
+### 😄 Project Vibe
+
+> 📡 *172/172 FIR filter tests passed—DSP math & Verilog working in harmony!* 🚀
+
+<p align="center">
+  <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="320" alt="Project meme" />
+</p>
