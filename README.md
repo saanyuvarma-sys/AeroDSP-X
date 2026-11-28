@@ -2,12 +2,12 @@
 # AeroDSP-X
 ### Aerospace-Inspired Sensor Signal Conditioning and Vibration Monitoring Using Verilog RTL
 
-## Project Overview
+## 📌 Project Overview
 AeroDSP-X is a digital signal processing RTL project designed to explore sensor signal conditioning and vibration event detection.
 
 The system combines an 8-tap symmetric FIR filter with a programmable vibration monitoring module.
 
-## Architecture
+## 🧩 Architecture
 
 1. **FIR Filter:** Processes incoming 16-bit signed samples using fixed-point coefficients.
 2. **Vibration Monitor:** Detects high vibration using programmable threshold and hysteresis.
@@ -76,5 +76,5 @@ This is an educational prototype inspired by aerospace sensor applications. It i
 B.Tech Electronics and Communication Engineering Student
 
 <p align="center">
-  <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="260" alt="AeroDSP-X preview" />
+  <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="220" alt="AeroDSP-X preview" />
 </p>
