@@ -77,10 +77,10 @@ B.Tech Electronics and Communication Engineering Student
 
 ---
 
-### 😄 Project Vibe
+### 🌸 Project Vibe ✨
 
-> 📡 *172/172 FIR filter tests passed—DSP math & Verilog working in harmony!* 🚀
+> 🌸 *172/172 FIR filter tests passed—aerospace DSP & Verilog glowing!* ✨📡
 
 <p align="center">
-  <img src="https://api.memegen.link/images/buzz/172_out_of_172_tests/Passed_in_AeroDSP-X.png" width="320" alt="Project meme" />
+  <img src="https://api.memegen.link/images/buzz/172_of_172_FIR_tests_passed/Girls_who_do_DSP_and_Verilog.png" width="380" alt="AeroDSP-X cute meme" />
 </p>
