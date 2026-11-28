@@ -74,3 +74,7 @@ This is an educational prototype inspired by aerospace sensor applications. It i
 
 ## Author
 B.Tech Electronics and Communication Engineering Student
+
+<p align="center">
+  <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="260" alt="AeroDSP-X preview" />
+</p>
