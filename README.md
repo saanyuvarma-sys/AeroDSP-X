@@ -82,5 +82,5 @@ B.Tech Electronics and Communication Engineering Student
 > 📡 *172/172 FIR filter tests passed—DSP math & Verilog working in harmony!* 🚀
 
 <p align="center">
-  <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="320" alt="Project meme" />
+  <img src="https://api.memegen.link/images/buzz/172_out_of_172_tests/Passed_in_AeroDSP-X.png" width="320" alt="Project meme" />
 </p>
