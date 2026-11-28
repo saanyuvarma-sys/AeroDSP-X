@@ -1,9 +1,9 @@
 
 # 📡 AeroDSP-X
 
-![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=flat-square)
-![Yosys](https://img.shields.io/badge/Yosys-0F766E?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=for-the-badge)
+![Yosys](https://img.shields.io/badge/Yosys-0F766E?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ### Aerospace-Inspired Sensor Signal Conditioning and Vibration Monitoring Using Verilog RTL
 
 ## 📌 Project Overview
@@ -79,6 +79,8 @@ This is an educational prototype inspired by aerospace sensor applications. It i
 ## 👩‍💻 Author
 B.Tech Electronics and Communication Engineering Student
 
+---
+
 <p align="center">
-  <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="220" alt="AeroDSP-X preview" />
+  <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="240" alt="AeroDSP-X preview" />
 </p>
