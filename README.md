@@ -82,5 +82,5 @@ B.Tech Electronics and Communication Engineering Student
 > 🌸 *172/172 FIR filter tests passed—aerospace DSP & Verilog glowing!* ✨📡
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="AeroDSP-X cute meme" />
+  <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="260" alt="AeroDSP-X cute meme" />
 </p>
