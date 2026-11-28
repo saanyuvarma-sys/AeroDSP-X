@@ -77,9 +77,9 @@ B.Tech Electronics and Communication Engineering Student
 
 ---
 
-### 🌿 Project Vibe ✨
+### 🌸 Project Vibe ✨
 
-> 🌿 *172/172 FIR filter tests passed—aerospace DSP & Verilog glowing!* ✨📡
+> 🌸 *172/172 FIR filter tests passed—aerospace DSP & Verilog glowing!* ✨📡
 
 <p align="center">
   <img src="https://media.giphy.com/media/ZCSZp478OpzSMpAAFc/giphy.gif" width="260" alt="AeroDSP-X cute meme" />
