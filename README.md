@@ -1,5 +1,9 @@
 
-# AeroDSP-X
+# 📡 AeroDSP-X
+
+![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=flat-square)
+![Yosys](https://img.shields.io/badge/Yosys-0F766E?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ### Aerospace-Inspired Sensor Signal Conditioning and Vibration Monitoring Using Verilog RTL
 
 ## 📌 Project Overview
@@ -13,7 +17,7 @@ The system combines an 8-tap symmetric FIR filter with a programmable vibration 
 2. **Vibration Monitor:** Detects high vibration using programmable threshold and hysteresis.
 3. **Top Module:** Integrates both modules into one system.
 
-## Features
+## ✨ Features
 - 8-tap symmetric FIR filter
 - Fixed-point arithmetic (Q1.15 coefficients)
 - Signed 16-bit input and output
@@ -22,7 +26,7 @@ The system combines an 8-tap symmetric FIR filter with a programmable vibration 
 - Consecutive-sample alarm detection
 - Functional verification using SystemVerilog testbenches
 
-## Verification
+## 🧪 Verification
 
 FIR verification:
 - Total comparisons: 172
@@ -34,7 +38,7 @@ Integrated system scenarios:
 - High vibration detection
 - Alarm clearing
 
-## Synthesis
+## ⚙️ Synthesis
 
 Tool: Yosys
 
@@ -45,7 +49,7 @@ Previously recorded synthesis results:
 
 These are generic synthesis statistics, not physical chip area, power, or timing measurements.
 
-## Files
+## 📁 Files
 
 | File | Description |
 |---|---|
@@ -54,7 +58,7 @@ These are generic synthesis statistics, not physical chip area, power, or timing
 | fir_testbench.sv | FIR verification testbench |
 | run.ys | Yosys synthesis script |
 
-## Tools Used
+## 🛠️ Tools Used
 - Verilog / SystemVerilog
 - Icarus Verilog
 - EDA Playground
@@ -62,17 +66,17 @@ These are generic synthesis statistics, not physical chip area, power, or timing
 - Yosys
 - GitHub
 
-## Learning Outcomes
+## 📚 Learning Outcomes
 - RTL design and module integration
 - Fixed-point DSP implementation
 - Functional verification
 - Testbench development
 - Logic synthesis using Yosys
 
-## Disclaimer
+## ⚠️ Disclaimer
 This is an educational prototype inspired by aerospace sensor applications. It is not certified or qualified for actual aerospace or flight-critical use.
 
-## Author
+## 👩‍💻 Author
 B.Tech Electronics and Communication Engineering Student
 
 <p align="center">
